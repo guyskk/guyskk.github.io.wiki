@@ -3,9 +3,6 @@
 - nginx
 - supervisor
 - docker
-- tmux
-- vim
+- htop / tmux / vim / curl / wget / rsync
 - juicefs
-- htop
 - pyenv + virtualenv
-- node
