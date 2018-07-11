@@ -1,0 +1,10 @@
+- systemd
+- nginx
+- supervisor
+- docker
+- tmux
+- vim
+- juicefs
+- htop
+- pyenv + virtualenv
+- node
